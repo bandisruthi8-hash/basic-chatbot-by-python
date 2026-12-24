@@ -1,0 +1,25 @@
+
+# Basic Rule-Based Chatbot
+
+def chatbot():
+    print("Chatbot: Hello! Welcome to my chatbot.")
+    print("Chatbot: You can type 'hello', 'how are you', or 'bye'.")
+
+    while True:
+        user = input("You: ").lower().strip()
+
+        if user == "hello":
+            print("Chatbot: Hi!")
+
+        elif user == "how are you":
+            print("Chatbot: I'm fine, thanks!")
+
+        elif user == "bye":
+            print("Chatbot: Goodbye!")
+            break
+
+        else:
+            print("Chatbot: Sorry, I don't understand.")
+
+# Start the chatbot
+chatbot()
